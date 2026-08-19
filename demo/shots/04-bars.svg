@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="726" height="323" viewBox="0 0 726 323" font-family="JetBrains Mono, Cascadia Mono, Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13">
+<rect width="100%" height="100%" rx="10" fill="#0e1013"/>
+<rect width="100%" height="40" fill="#16191e"/>
+<circle cx="18" cy="20" r="5" fill="#ff2d78"/><circle cx="34" cy="20" r="5" fill="#2c3138"/><circle cx="50" cy="20" r="5" fill="#2c3138"/>
+<text x="66" y="24" fill="#e6e2da" font-size="12.5" xml:space="preserve">› go</text>
+<text x="20" y="72.0" fill="#e6e2da" xml:space="preserve"> R1  works on mobile      ████████████████  no overflow       0:05</text>
+<text x="20" y="87.2" fill="#e6e2da" xml:space="preserve"> R2  email-only login     ████████████████  ✗ gate            0:04</text>
+<text x="20" y="102.4" fill="#e6e2da" xml:space="preserve">     ↳ docstring still said "password" explaining its absence; reworded, no logic change</text>
+<text x="20" y="117.6" fill="#e6e2da" xml:space="preserve"> R2  email-only login     ████████████████  magic_link ok     0:02</text>
+<text x="20" y="132.8" fill="#e6e2da" xml:space="preserve"> R3  price is $47         ████████████████  ✗ gate            0:03</text>
+<text x="20" y="148.0" fill="#e6e2da" xml:space="preserve">     ↳ history comment still had "$29" in it; stripped the digit, kept the note</text>
+<text x="20" y="163.2" fill="#e6e2da" xml:space="preserve"> R3  price is $47         ████████████████  0 leftovers       0:02</text>
+<text x="20" y="178.4" fill="#e6e2da" xml:space="preserve"> R4  checkout intact      ████████████████  diff empty        0:01</text>
+<text x="20" y="193.6" fill="#e6e2da" xml:space="preserve"> R5  skool → new tab      ████████████████  target=_blank     0:02</text>
+<text x="20" y="208.8" fill="#e6e2da" xml:space="preserve"> R6  feels premium        ░░░░░░░░░░░░░░░░  no measurable     manual</text>
+<text x="20" y="224.0" fill="#e6e2da" xml:space="preserve"> R7  due Friday           ████████░░░░░░░░  T-2d              manual</text>
+<text x="20" y="239.2" fill="#e6e2da" xml:space="preserve"></text>
+<text x="20" y="254.4" fill="#e6e2da" xml:space="preserve"> ┌────────────────────────────┐</text>
+<text x="20" y="269.6" fill="#e6e2da" xml:space="preserve"> │  ✔ 5/5 PROVEN · 0:19       │   yours: define "premium", ship by Fri</text>
+<text x="20" y="284.8" fill="#e6e2da" xml:space="preserve"> └────────────────────────────┘</text>
+<text x="20" y="300.0" fill="#e6e2da" xml:space="preserve"> heartbeat  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁█</text>
+</svg>

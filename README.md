@@ -16,11 +16,13 @@ pytest runs the tests (`python -m pytest tests -q`) and nothing else.
 
 ## What you'll see
 
-![a decision, answered BLUF](demo/shots/01-bluf.png)
+![an insult, answered with the hand](demo/shots/08-banter.svg)
 
-![a rant, answered as a contract table](demo/shots/03-contract.png)
+![a decision, answered BLUF](demo/shots/01-bluf.svg)
 
-![the build running, one bar per requirement](demo/shots/04-bars.png)
+![a rant, answered as a contract table](demo/shots/03-contract.svg)
+
+![the build running, one bar per requirement](demo/shots/04-bars.svg)
 
 ## The three hooks
 
