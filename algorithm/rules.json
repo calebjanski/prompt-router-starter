@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "classifier": "rules",
+  "threshold": 0.35,
+  "tie_band": 0.1,
+  "default_skin": "bluf",
+  "skins": {
+    "minimal": {
+      "tier": "E1",
+      "signals": {
+        "ack_or_rating": 0.9,
+        "very_short": 0.3
+      }
+    },
+    "bluf": {
+      "tier": "E2",
+      "signals": {
+        "decision_shape": 0.55,
+        "question_shape": 0.25,
+        "decision_lexicon": 0.2
+      }
+    },
+    "sitrep": {
+      "tier": "E3",
+      "signals": {
+        "progress_shape": 0.6,
+        "ledger_on_disk": 0.15,
+        "build_in_flight": 0.15
+      }
+    },
+    "contract": {
+      "tier": "E4",
+      "signals": {
+        "obligation_clauses": {
+          "per_clause": 0.15,
+          "min": 3,
+          "cap": 0.75
+        },
+        "date_mention": 0.1,
+        "campaign_lexicon": 0.2
+      }
+    },
+    "bars": {
+      "tier": "E4",
+      "signals": {
+        "go_word": 0.7,
+        "ledger_approved": 0.3
+      }
+    },
+    "board": {
+      "tier": "E3",
+      "signals": {
+        "board_lexicon": 0.6,
+        "ledger_on_disk": 0.2
+      }
+    },
+    "receipt": {
+      "tier": "E2",
+      "signals": {
+        "receipt_lexicon": 0.7,
+        "ledger_on_disk": 0.2
+      }
+    },
+    "banter": {
+      "tier": "E1",
+      "signals": {
+        "insult_at_model": 0.9,
+        "very_short": 0.1
+      }
+    }
+  },
+  "explicit": {
+    "trailing_tokens": {
+      "/bluf": "bluf",
+      "/sitrep": "sitrep",
+      "/receipt": "receipt",
+      "/board": "board",
+      "/minimal": "minimal",
+      "/e1": "minimal",
+      "/e2": "bluf",
+      "/e3": "sitrep",
+      "/e4": "contract",
+      "/e5": "contract"
+    },
+    "whole_prompt": {
+      "sitrep": "sitrep",
+      "receipt": "receipt",
+      "board": "board",
+      "go": "bars"
+    }
+  },
+  "house": {
+    "set_pattern": "^default (bluf|sitrep|minimal|receipt|board|off)$"
+  },
+  "proofs": {
+    "allow_prefixes": [
+      "pytest",
+      "python",
+      "python3",
+      "grep",
+      "rg",
+      "git",
+      "ls",
+      "test",
+      "node",
+      "npm test",
+      "curl http://localhost",
+      "curl http://127.0.0.1"
+    ],
+    "per_proof_seconds": 15,
+    "total_seconds": 45
+  },
+  "lexicons": {
+    "decision": [
+      "should i",
+      "should we",
+      "worth",
+      "which",
+      "or ",
+      "either",
+      "better",
+      "pick",
+      "go with",
+      "instead",
+      "vs",
+      "versus",
+      "bother"
+    ],
+    "progress": [
+      "where are we",
+      "how's",
+      "hows",
+      "how is",
+      "going",
+      "status",
+      "progress",
+      "far along",
+      "update on",
+      "state of",
+      "where do we stand"
+    ],
+    "obligation": [
+      "needs to",
+      "need to",
+      "has to",
+      "have to",
+      "must",
+      "should",
+      "don't touch",
+      "dont touch",
+      "stays",
+      "no more",
+      "make sure",
+      "got to",
+      "gotta",
+      "keep",
+      "never",
+      "always",
+      "by friday",
+      "due"
+    ],
+    "campaign": [
+      "from scratch",
+      "master plan",
+      "redesign",
+      "rebuild",
+      "overhaul",
+      "end to end",
+      "the whole"
+    ],
+    "board": [
+      "board",
+      "kanban",
+      "columns"
+    ],
+    "receipt": [
+      "receipt",
+      "bill me",
+      "ticket"
+    ],
+    "insult": [
+      "fuck you",
+      "useless",
+      "idiot",
+      "stupid",
+      "shut up",
+      "you suck",
+      "rubbish",
+      "garbage",
+      "moron",
+      "trash"
+    ],
+    "ack": [
+      "thanks",
+      "thank you",
+      "cheers",
+      "ok",
+      "okay",
+      "cool",
+      "nice",
+      "great",
+      "yep",
+      "yes",
+      "no",
+      "got it",
+      "sounds good",
+      "ta"
+    ]
+  }
+}

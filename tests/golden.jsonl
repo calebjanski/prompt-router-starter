@@ -1,0 +1,148 @@
+{"prompt": "thanks", "skin": "minimal", "voice": "polite"}
+{"prompt": "cheers", "skin": "minimal", "voice": "blunt"}
+{"prompt": "ta", "skin": "minimal", "voice": "blunt"}
+{"prompt": "ok cool", "skin": "minimal", "voice": "blunt"}
+{"prompt": "ok thanks", "skin": "minimal", "voice": "polite"}
+{"prompt": "yep", "skin": "minimal", "voice": "terse"}
+{"prompt": "nice", "skin": "minimal", "voice": "upbeat"}
+{"prompt": "cool", "skin": "minimal", "voice": "upbeat"}
+{"prompt": "8/10", "skin": "minimal", "voice": "blunt"}
+{"prompt": "7", "skin": "minimal", "voice": "terse"}
+{"prompt": "9/10", "skin": "minimal", "voice": "upbeat"}
+{"prompt": "4/10", "skin": "minimal", "voice": "blunt"}
+{"prompt": "just the headline please /minimal", "skin": "minimal", "voice": "polite"}
+{"prompt": "one line only /minimal", "skin": "minimal", "voice": "terse"}
+{"prompt": "keep it to a line /e1", "skin": "minimal", "voice": "blunt"}
+{"prompt": "no waffle /e1", "skin": "minimal", "voice": "blunt"}
+{"prompt": "you're useless", "skin": "banter", "voice": "blunt"}
+{"prompt": "oh come on claude that was rubbish", "skin": "banter", "voice": "blunt"}
+{"prompt": "that answer was garbage claude", "skin": "banter", "voice": "blunt"}
+{"prompt": "you absolute moron", "skin": "banter", "voice": "blunt"}
+{"prompt": "you suck at this", "skin": "banter", "voice": "terse"}
+{"prompt": "shut up claude", "skin": "banter", "voice": "blunt"}
+{"prompt": "you're being stupid about this", "skin": "banter", "voice": "blunt"}
+{"prompt": "this is trash and you know it", "skin": "banter", "voice": "blunt"}
+{"prompt": "your last answer was rubbish, try again", "skin": "banter", "voice": "polite"}
+{"prompt": "u are being an idiot", "skin": "banter", "voice": "typo"}
+{"prompt": "wow claude thats stupid", "skin": "banter", "voice": "typo"}
+{"prompt": "honestly claude that was a stupid answer", "skin": "banter", "voice": "polite"}
+{"prompt": "fuck you, that is not what i asked for", "skin": "banter", "voice": "blunt"}
+{"prompt": "you have been useless today claude", "skin": "banter", "voice": "long"}
+{"prompt": "seriously claude, that is garbage", "skin": "banter", "voice": "blunt"}
+{"prompt": "Go.", "skin": "bars", "voice": "blunt", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "go!", "skin": "bars", "voice": "upbeat", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "build it", "skin": "bars", "voice": "blunt", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "Build it.", "skin": "bars", "voice": "terse", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "build it!", "skin": "bars", "voice": "upbeat", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "do it", "skin": "bars", "voice": "blunt"}
+{"prompt": "do it.", "skin": "bars", "voice": "terse", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "Do it!", "skin": "bars", "voice": "upbeat", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "run it", "skin": "bars", "voice": "blunt", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "run it.", "skin": "bars", "voice": "terse", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "Run it!", "skin": "bars", "voice": "upbeat", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "ship it", "skin": "bars", "voice": "blunt", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "Ship it.", "skin": "bars", "voice": "upbeat", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "make it so", "skin": "bars", "voice": "blunt"}
+{"prompt": "make it so.", "skin": "bars", "voice": "upbeat", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "board", "skin": "board", "voice": "blunt", "state": {"ledger_on_disk": true}}
+{"prompt": "Board", "skin": "board", "voice": "terse", "state": {"ledger_on_disk": true}}
+{"prompt": "show me the board", "skin": "board", "voice": "blunt", "state": {"ledger_on_disk": true}}
+{"prompt": "put the requirements on a board", "skin": "board", "voice": "blunt"}
+{"prompt": "can we see the board please", "skin": "board", "voice": "polite", "state": {"ledger_on_disk": true}}
+{"prompt": "throw that up on the board", "skin": "board", "voice": "upbeat", "state": {"ledger_on_disk": true}}
+{"prompt": "i want this as columns not a list", "skin": "board", "voice": "blunt"}
+{"prompt": "kanban view please", "skin": "board", "voice": "polite", "state": {"ledger_on_disk": true}}
+{"prompt": "stick it on the kanban", "skin": "board", "voice": "blunt", "state": {"ledger_on_disk": true}}
+{"prompt": "give me the board layout", "skin": "board", "voice": "terse", "state": {"ledger_on_disk": true}}
+{"prompt": "what's on the board right now?", "skin": "board", "voice": "polite", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "move the mobile item across the board", "skin": "board", "voice": "blunt", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "columns please, not prose", "skin": "board", "voice": "polite", "state": {"ledger_on_disk": true}}
+{"prompt": "the whole thing as a board would help", "skin": "board", "voice": "long", "state": {"ledger_on_disk": true}}
+{"prompt": "which items are in flight /board", "skin": "board", "voice": "blunt", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "lay it out for me /board", "skin": "board", "voice": "polite", "state": {"ledger_on_disk": true}}
+{"prompt": "receipt.", "skin": "receipt", "voice": "terse", "state": {"ledger_on_disk": true}}
+{"prompt": "receipt please", "skin": "receipt", "voice": "polite", "state": {"ledger_on_disk": true}}
+{"prompt": "give me the receipt for that run", "skin": "receipt", "voice": "blunt", "state": {"ledger_on_disk": true}}
+{"prompt": "bill me for the last hour", "skin": "receipt", "voice": "blunt", "state": {"ledger_on_disk": true}}
+{"prompt": "can i get a receipt for this session?", "skin": "receipt", "voice": "polite", "state": {"ledger_on_disk": true}}
+{"prompt": "raise a ticket for the checkout bug", "skin": "receipt", "voice": "polite"}
+{"prompt": "log a ticket on that", "skin": "receipt", "voice": "blunt"}
+{"prompt": "what did that cost me, receipt please", "skin": "receipt", "voice": "blunt", "state": {"ledger_on_disk": true}}
+{"prompt": "receipt for the mobile work", "skin": "receipt", "voice": "terse", "state": {"ledger_on_disk": true}}
+{"prompt": "i want the receipt in full", "skin": "receipt", "voice": "blunt", "state": {"ledger_on_disk": true}}
+{"prompt": "ticket it", "skin": "receipt", "voice": "terse"}
+{"prompt": "print the receipt when you are done", "skin": "receipt", "voice": "polite", "state": {"ledger_on_disk": true}}
+{"prompt": "bill me for todays session", "skin": "receipt", "voice": "typo", "state": {"ledger_on_disk": true}}
+{"prompt": "what does that add up to /receipt", "skin": "receipt", "voice": "blunt", "state": {"ledger_on_disk": true}}
+{"prompt": "summarise the spend /receipt", "skin": "receipt", "voice": "polite", "state": {"ledger_on_disk": true}}
+{"prompt": "where are we on the pricing page", "skin": "sitrep", "voice": "blunt", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "how's the email login going", "skin": "sitrep", "voice": "blunt", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "status on the mobile fixes", "skin": "sitrep", "voice": "terse", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "any progress on the skool tab?", "skin": "sitrep", "voice": "polite", "state": {"ledger_on_disk": true}}
+{"prompt": "how far along is the checkout work?", "skin": "sitrep", "voice": "polite", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "update on the nav please", "skin": "sitrep", "voice": "polite", "state": {"ledger_on_disk": true}}
+{"prompt": "where do we stand", "skin": "sitrep", "voice": "blunt", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "hows it going with the tests", "skin": "sitrep", "voice": "typo", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "what's the state of the login work?", "skin": "sitrep", "voice": "polite", "state": {"ledger_on_disk": true}}
+{"prompt": "how is the pricing rollout coming along?", "skin": "sitrep", "voice": "polite", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "is the mobile work still going?", "skin": "sitrep", "voice": "polite", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "progress?", "skin": "sitrep", "voice": "terse", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "sitrep", "skin": "sitrep", "voice": "blunt", "state": {"ledger_on_disk": true}}
+{"prompt": "Sitrep", "skin": "sitrep", "voice": "terse", "state": {"ledger_on_disk": true}}
+{"prompt": "where's the members area at /sitrep", "skin": "sitrep", "voice": "blunt", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "give me the picture /sitrep", "skin": "sitrep", "voice": "terse", "state": {"ledger_on_disk": true}}
+{"prompt": "walk me through today /e3", "skin": "sitrep", "voice": "polite", "state": {"ledger_on_disk": true}}
+{"prompt": "how are we doing overall /e3", "skin": "sitrep", "voice": "upbeat", "state": {"ledger_on_disk": true}}
+{"prompt": "the pricing page needs one number, kill the old plan table, keep the founding line at the top, don't touch the nav and make sure it still reads on a phone", "skin": "contract", "voice": "blunt"}
+{"prompt": "right, the welcome email has to go out on signup, the intro video needs to autoplay muted, we should log every click and the copy stays in your voice", "skin": "contract", "voice": "upbeat"}
+{"prompt": "when you get a moment, could the checkout keep the guest option, the email field must validate properly, and the confirmation page needs to show the order number", "skin": "contract", "voice": "polite"}
+{"prompt": "keep it mobile first, no side scroll, price shows once, don't touch checkout, tests must pass", "skin": "contract", "voice": "terse"}
+{"prompt": "the blog index shoud be newest first, dont touch the rss feed, keep teh tags visible, make sure images lazy load and never inline base64", "skin": "contract", "voice": "typo"}
+{"prompt": "so the docs site: every page must have a next link at the bottom, the search box has to sit in the header, code blocks need a copy button, we should drop the old v1 pages, keep the sidebar collapsed on mobile and never show two scrollbars at once", "skin": "contract", "voice": "long"}
+{"prompt": "strip the hero copy back, keep one call to action and don't add another modal", "skin": "contract", "voice": "blunt"}
+{"prompt": "please could the invoice screen total in bold, the vat line must show separately, and the pdf export needs to work by friday", "skin": "contract", "voice": "polite"}
+{"prompt": "love this, so: the signup form should be one screen, the password rules need to be visible up front, we must email a confirmation, keep the plan picker simple and drop the phone field", "skin": "contract", "voice": "upbeat"}
+{"prompt": "redo the landing page from scratch, one headline, one proof line, keep the video above the fold and never more than two buttons", "skin": "contract", "voice": "blunt"}
+{"prompt": "newsletter: subject line under 60 chars, one image max, always link the archive, don't send before 9am and keep unsubscribe visible", "skin": "contract", "voice": "terse"}
+{"prompt": "right, the crm import: dedupe on email, map the company field, skip rows with no name, log every skipped row, we need to keep the original csv, the run must be repeatable and it should finish in under a minute", "skin": "contract", "voice": "long"}
+{"prompt": "what do you make of this /e4", "skin": "contract", "voice": "blunt"}
+{"prompt": "lay out the requirements /e4", "skin": "contract", "voice": "polite"}
+{"prompt": "one row will do /e5", "skin": "contract", "voice": "terse"}
+{"prompt": "hold me to this /e5", "skin": "contract", "voice": "blunt"}
+{"prompt": "should we run the launch on a saturday or a weekday?", "skin": "bluf", "voice": "blunt"}
+{"prompt": "is it worth building the export now or after launch?", "skin": "bluf", "voice": "blunt"}
+{"prompt": "which do you reckon, stripe or paddle?", "skin": "bluf", "voice": "blunt"}
+{"prompt": "should i write the sales page myself or hand it over?", "skin": "bluf", "voice": "polite"}
+{"prompt": "do we go with the dark theme or keep the cream one?", "skin": "bluf", "voice": "upbeat"}
+{"prompt": "postgres vs sqlite for this, what would you pick?", "skin": "bluf", "voice": "terse"}
+{"prompt": "better to record the course in one go or in chunks?", "skin": "bluf", "voice": "polite"}
+{"prompt": "what's the capital of peru", "skin": "bluf", "voice": "terse"}
+{"prompt": "how many days until the end of the month?", "skin": "bluf", "voice": "polite"}
+{"prompt": "what does cors actually mean", "skin": "bluf", "voice": "blunt"}
+{"prompt": "who wrote the original unix shell?", "skin": "bluf", "voice": "polite"}
+{"prompt": "is 4gb enough ram for this laptop?", "skin": "bluf", "voice": "blunt"}
+{"prompt": "what's the difference between a worktree and a branch?", "skin": "bluf", "voice": "polite"}
+{"prompt": "how long does a skool trial last", "skin": "bluf", "voice": "blunt"}
+{"prompt": "wats the diff between npm and pnpm", "skin": "bluf", "voice": "typo"}
+{"prompt": "the pricing page feels off", "skin": "bluf", "voice": "blunt"}
+{"prompt": "i'm not sure about the new hero image", "skin": "bluf", "voice": "blunt"}
+{"prompt": "hmm", "skin": "bluf", "voice": "terse"}
+{"prompt": "the launch is next month", "skin": "bluf", "voice": "blunt"}
+{"prompt": "something feels wrong with the copy", "skin": "bluf", "voice": "blunt"}
+{"prompt": "let's talk about the podcast", "skin": "bluf", "voice": "upbeat"}
+{"prompt": "i keep coming back to the same problem", "skin": "bluf", "voice": "long"}
+{"prompt": "not sure that landing page is working", "skin": "bluf", "voice": "blunt"}
+{"prompt": "maybe we do the video next", "skin": "bluf", "voice": "upbeat"}
+{"prompt": "it's fine either way", "skin": "bluf", "voice": "terse"}
+{"prompt": "give me the call on this /bluf", "skin": "bluf", "voice": "blunt"}
+{"prompt": "what should we do about the pricing tiers /bluf", "skin": "bluf", "voice": "polite"}
+{"prompt": "your read on this /e2", "skin": "bluf", "voice": "blunt"}
+{"prompt": "quick answer please /e2", "skin": "bluf", "voice": "polite"}
+{"prompt": "sort the mobile nav out, its overlapping on iphone and the burger doesnt close", "skin": "contract", "voice": "typo"}
+{"prompt": "this code is stupid", "skin": "bluf", "voice": "blunt"}
+{"prompt": "make the hero bigger and drop the second cta", "skin": "bluf", "voice": "blunt"}
+{"prompt": "any movement on the docs site?", "skin": "sitrep", "voice": "polite", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
+{"prompt": "that was a rubbish answer", "skin": "banter", "voice": "blunt"}
+{"prompt": "what did all that cost", "skin": "receipt", "voice": "terse", "state": {"ledger_on_disk": true}}
+{"prompt": "can i see everything in flight side by side", "skin": "board", "voice": "polite", "state": {"ledger_on_disk": true}}
+{"prompt": "yes go ahead", "skin": "bars", "voice": "upbeat", "state": {"ledger_on_disk": true, "ledger_approved": true, "build_in_flight": true}}
