@@ -1,12 +1,12 @@
 # prompt-router-starter
 
-One hook, one algorithm, your AI's voice under your control.
-A UserPromptSubmit hook scores your prompt's shape, picks a skin (a depth and a voice),
-and injects it beside the prompt. The same hook carries a numbered requirements ledger,
-and a Stop hook runs the proofs and refuses a false done. Small enough to read and edit.
-Python 3.10+ on PATH, stdlib only, zero runtime dependencies, nothing to install.
-Claude Code only: the hook shapes are its own, Codex and Gemini mirrors are out of scope.
-pytest runs the tests (`python -m pytest tests -q`) and nothing else.
+A design pattern you can use, not a complete solution.
+A prompt injection, triggered from a UserPromptSubmit hook, decides how the reply should look
+before the model answers: it scores the prompt's shape against readable rules and injects one
+output style beside the prompt. The same hook carries a numbered requirements ledger, and a
+Stop hook runs the proofs and refuses a false done. This is a demo of the pattern, not a
+working solution: the styles are placeholders, the mechanism is the point.
+Python 3.10+, stdlib only, nothing to install. Claude Code only. Tests: `python -m pytest tests -q`.
 
 ## Setup
 
