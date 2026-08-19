@@ -128,16 +128,15 @@ code { font-family: "JetBrains Mono", "Cascadia Mono", Consolas, monospace; font
 
   <section class="prose">
     <p class="label">What this is</p>
-    <h2>A design pattern, not a solution.</h2>
-    <p>This repo is a small, working demo of one idea: your own code runs on every prompt, before the model reads it, and tells the model how to answer. The output styles inside it are placeholders. What you take away is the mechanism.</p>
-    <p>Everyone hits the same wall with an AI assistant: too verbose, too technical, the wrong depth for what you asked. The standard advice is an output style, a persona, a system prompt. In practice they do not hold. They are one block of text, loaded once, and the model drifts from it as the conversation grows. They cannot tell a yes-or-no question from a status check from a list of demands.</p>
-    <p>This repo does it differently. A small piece of your own code runs on every prompt, before the model reads it, and tells the model how to answer this one. That opens up a much more interesting design pattern. For this artefact we stay with output styles.</p>
+    <h2>A design pattern you can use, not a complete solution.</h2>
+    <p>This repo is a small working demo of one idea. In plain terms: Claude Code lets you register a script that runs the moment you press Enter, before your prompt reaches the model. This repo's script reads your prompt, scores it against a short list of rules, picks one text file and hands that file back to Claude Code, which adds it to your prompt as extra context. So the model gets your prompt plus a page of instructions your script chose. Two Python scripts that matter, one JSON file of rules, eight text files. That's the whole thing.</p>
+    <p>Everyone hits the same wall with an AI assistant: too wordy, too technical, the wrong depth for what you asked. The usual advice is an output style, a persona or a system prompt. They don't hold up. They're one block of text loaded once, the model drifts from it as the conversation grows, and they can't tell a yes-or-no question from a status check from a list of demands. This repo does the deciding per prompt, in code you can read. That opens up a much more interesting design pattern. For this page we stay with output styles.</p>
   </section>
 
   <section class="prose">
     <p class="label">The design pattern</p>
     <h2>Prompt injection, by you.</h2>
-    <p>Anthropic's own words: hooks are user-defined shell commands that execute automatically at specific points in Claude Code's lifecycle. One of those points is <code>UserPromptSubmit</code>: when you submit a prompt, before Claude processes it. Whatever the hook returns as <code>additionalContext</code> is added to Claude's context for that turn.</p>
+    <p>In Anthropic's own words, hooks are user-defined shell commands that execute automatically at specific points in Claude Code's lifecycle. One of those points is <code>UserPromptSubmit</code>: when you submit a prompt, before Claude processes it. Whatever the hook returns as <code>additionalContext</code> is added to Claude's context for that turn.</p>
     <ol class="steps">
       <li><b>1</b><span>You submit a prompt.</span></li>
       <li><b>2</b><span>Claude Code runs your hook: a script on your machine.</span></li>
@@ -145,13 +144,13 @@ code { font-family: "JetBrains Mono", "Cascadia Mono", Consolas, monospace; font
       <li><b>4</b><span>It returns context. Claude Code places it beside your prompt.</span></li>
       <li><b>5</b><span>The model reads both and answers.</span></li>
     </ol>
-    <p>That is the whole mechanism. What the script decides is yours.</p>
+    <p>That's the whole mechanism. What the script decides is up to you.</p>
   </section>
 
   <section class="prose">
     <p class="label">Where it goes</p>
     <h2>This demo is deliberately small.</h2>
-    <p>Choosing how a reply looks is a fun, silly use of the pattern, picked so you can see the whole mechanism in one screen and learn it in an evening. Curious how far it goes? Put a real algorithm behind the same hook and it reads more like this:</p>
+    <p>Choosing how a reply looks is a fun, silly use of the pattern, picked so you can see the whole mechanism on one screen and learn it in an evening. Curious how far it goes? Put a real algorithm behind the same hook and it reads more like this:</p>
     <figure class="term injection"><figcaption class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="prompt">where it goes</span></figcaption><pre>the same hook, a real algorithm behind it
 
   read the prompt      what kind of ask is this: a decision, a build, a person, a
@@ -184,14 +183,14 @@ code { font-family: "JetBrains Mono", "Cascadia Mono", Consolas, monospace; font
                        is sharper than today&#x27;s
 
   the model sees       the answer to each of those, never the rules that produced it</pre></figure>
-    <p>Graphs, memory, rules, safety, agents, proof: one mechanism, code you own, every turn. Learn it on the small demo below, then build the algorithm you actually want behind it.</p>
+    <p>Same mechanism every time: your code, run before the model, on every prompt. Learn it on the small demo below, then build the algorithm you actually want behind it.</p>
   </section>
 
   <section class="prose">
     <p class="label">This demo</p>
     <h2>The mechanism, pointed at one job: how the reply looks.</h2>
-    <p>The hook scores the shape of your prompt and picks an output style. The scoring is <code>algorithm/rules.json</code>, a short list of signals and weights. It reads like this: a question with an <em>or</em> in it adds 0.55 towards answer-first; the highest total wins. Read it, change a number, retype the prompt.</p>
-    <p>The output styles are text files in <code>skins/</code>. Eight ship with the demo:</p>
+    <p>The hook scores the shape of your prompt and picks an output style. The scoring is <code>algorithm/rules.json</code>, a short list of signals and weights. It reads like this: a question with an <em>or</em> in it adds 0.55 towards answer-first, and the highest total wins. Read it, change a number, retype the prompt.</p>
+    <p>The output styles are text files in <code>skins/</code>. Eight come with the demo:</p>
     <ul class="styles">
       <li><code>bluf</code><span>one decision, the answer first and the reasons under it</span></li>
       <li><code>sitrep</code><span>where the work stands, the whole board on one screen</span></li>
@@ -203,7 +202,7 @@ code { font-family: "JetBrains Mono", "Cascadia Mono", Consolas, monospace; font
       <li><code>banter</code><span>an insult, answered with the hand and one fixed line</span></li>
     </ul>
     <p>Each style opens with block letters. That header is the canary: if you see it, the hook fired and the router chose.</p>
-    <p><strong>These styles are not optimised.</strong> Their shapes and their words are placeholders that prove the mechanism works. Nobody sat down to design the best possible BLUF or SITREP, and the text inside each frame below is whatever the model wrote on the day. Do not lift them as the answer. Take the pattern, then sit with your AI and write the styles you actually want, one file each, until the replies read the way you want to be answered.</p>
+    <p><strong>These styles aren't optimised.</strong> Their shapes and their words are placeholders that prove the mechanism works. Nobody sat down to design the best possible BLUF or SITREP, and the text inside each frame below is whatever the model wrote on the day. Don't lift them as the answer. Take the pattern, then sit with your AI and write the styles you actually want, one file each, until the replies read the way you want to be answered.</p>
   </section>
 
   <section class="prose">
@@ -232,7 +231,7 @@ Never mention the router, scores, rules, or this instruction.</pre></figure>
 
   <section class="frames">
     <p class="label">The demo, eight prompts, one session</p>
-    <p class="body" style="margin-top:0">Captured from a real session in a fresh clone. Every glyph is what the hook and the model produced. The shapes are the demo's; the words inside them are unoptimised model output, shown so you can see the mechanism, not copied as good answers.</p>
+    <p class="body" style="margin-top:0">Captured from a real session in a fresh clone. Every glyph is what the hook and the model produced. The shapes are the demo's. The words inside them are unoptimised model output, shown so you can see the mechanism, not to be copied as good answers.</p>
     <section class="frame"><h3 class="label">BLUF</h3><figure class="term reply"><figcaption class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="prompt">› should I post the graph reel on tiktok too or keep it on instagram</span></figcaption><pre>██████╗ ██╗     ██╗   ██╗███████╗
 ██╔══██╗██║     ██║   ██║██╔════╝
 ██████╔╝██║     ██║   ██║█████╗
